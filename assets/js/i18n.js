@@ -1,369 +1,159 @@
-
-/* =========================================
-   Loja MZ — Sistema de tradução PT / EN
-   ========================================= */
-
-const translations = {
+const LEOTECH_I18N = {
   pt: {
-    home: "Início",
-    products: "Produtos",
-    categories: "Categorias",
-    contact: "Contacto",
-    cart: "Carrinho",
-    my_account: "A minha conta",
-    login: "Entrar",
-    register: "Criar conta",
-    logout: "Terminar sessão",
-    loading: "A carregar...",
-    see_all: "Ver tudo",
-    search_placeholder: "Pesquisar produtos...",
-    rights: "Todos os direitos reservados.",
-    quick_links: "Links rápidos",
-    footer_about: "A sua loja online para malas, roupas, telemóveis e acessórios em Moçambique.",
-    free_delivery: "Entregas em Maputo",
-    hero_badge: "Novidades",
-    hero_title: "Compre malas, roupas, telemóveis e acessórios",
-    hero_text: "Produtos selecionados com preços em Metical e entrega em Moçambique.",
-    shop_now: "Comprar agora",
-    shop_by_category: "Comprar por categoria",
-    featured_products: "Produtos destacados",
-    fast_delivery: "Entrega rápida",
-    fast_delivery_text: "Entregas em Maputo e outras zonas.",
-    secure_payment: "Pagamento seguro",
-    secure_payment_text: "Multicaixa Express, transferência ou pagamento na entrega.",
-    support: "Suporte",
-    support_text: "Fale connosco por telefone, e-mail ou WhatsApp.",
-    no_categories: "Nenhuma categoria disponível.",
-    no_products: "Nenhum produto disponível.",
-    error_loading_categories: "Erro ao carregar categorias.",
-    error_loading_products: "Erro ao carregar produtos.",
-    added_to_cart: "Produto adicionado ao carrinho",
-    all_products: "Todos os produtos disponíveis",
-    filters: "Filtros",
-    category: "Categoria",
-    all_categories: "Todas as categorias",
-    sort_by: "Ordenar por",
-    newest: "Mais recentes",
-    price_low_high: "Preço: menor para maior",
-    price_high_low: "Preço: maior para menor",
-    name_a_z: "Nome: A-Z",
-    price_range: "Intervalo de preço",
-    min_price: "Mínimo",
-    max_price: "Máximo",
-    in_stock_only: "Apenas produtos em stock",
-    apply_filters: "Aplicar filtros",
-    clear_filters: "Limpar filtros",
-    results_found: "produto(s) encontrado(s)",
-    category_label: "Categoria:",
-    no_products_found: "Nenhum produto encontrado",
-    no_products_found_text: "Tente alterar os filtros ou pesquisar por outro termo.",
-    promotion: "Promoção",
-    out_of_stock: "Esgotado",
-    add_to_cart: "Adicionar",
-    loading_products: "A carregar produtos...",
-    product_not_found: "Produto não encontrado",
-    back_to_products: "Voltar aos produtos",
-    choose_option: "Escolha uma opção",
-    quantity: "Quantidade",
-    add_to_cart_full: "Adicionar ao carrinho",
-    buy_now: "Comprar agora",
-    in_stock: "Em stock",
-    product_unavailable: "Este produto não está disponível.",
-    product_details: "Detalhes do produto",
-    related_products: "Produtos relacionados",
-    no_related_products: "Nenhum produto relacionado disponível.",
-    delivery_info: "Entrega em Maputo e outras zonas.",
-    payment_info: "Multicaixa Express, transferência ou pagamento na entrega.",
-    support_info: "Suporte: +258 85 321 7149",
-    shopping_cart: "Carrinho de compras",
-    cart_empty: "O seu carrinho está vazio",
-    cart_empty_text: "Adicione produtos para continuar a compra.",
-    continue_shopping: "Continuar a comprar",
-    product: "Produto",
-    price: "Preço",
-    subtotal: "Subtotal",
-    total: "Total",
-    remove: "Remover",
-    clear_cart: "Limpar carrinho",
-    proceed_to_checkout: "Finalizar compra",
-    cart_updated: "Carrinho atualizado",
-    product_removed: "Produto removido do carrinho",
-    cart_cleared: "Carrinho limpo",
-    order_summary: "Resumo do pedido",
-    items: "artigo(s)",
-    delivery_fee: "Taxa de entrega",
-    calculated_at_checkout: "Calculado no checkout",
-    free: "Grátis",
-    checkout_title: "Finalizar compra",
-    checkout_subtitle: "Confirme os seus dados e finalize o pedido.",
-    customer_information: "Dados do cliente",
-    full_name: "Nome completo",
-    email: "E-mail",
-    phone: "Telefone",
-    alternative_phone: "Telefone alternativo",
-    delivery_address: "Morada de entrega",
-    province: "Província",
-    city: "Cidade / Distrito",
-    neighborhood: "Bairro",
-    street: "Rua / Avenida",
-    address_reference: "Ponto de referência",
-    payment_method: "Método de pagamento",
-    multicaixa_express: "Multicaixa Express",
-    multicaixa_express_text: "Receberá instruções para confirmar o pagamento.",
-    bank_transfer: "Transferência bancária",
-    bank_transfer_text: "Envie o comprovativo após a transferência.",
-    cash_on_delivery: "Pagamento na entrega",
-    cash_on_delivery_text: "Pague em dinheiro ao receber o pedido.",
-    order_notes: "Notas do pedido",
-    order_notes_placeholder: "Escreva alguma observação sobre a entrega ou o pedido...",
-    place_order: "Confirmar pedido",
-    back_to_cart: "Voltar ao carrinho",
-    processing_order: "A processar pedido...",
-    order_created: "Pedido criado com sucesso",
-    order_number: "Número do pedido",
-    view_order: "Ver pedido",
-    order_error: "Erro ao criar pedido",
-    order_error_text: "Verifique os dados e tente novamente.",
-    fill_required_fields: "Preencha os campos obrigatórios",
-    check_form_data: "Verifique os dados do formulário.",
-    my_orders: "Os meus pedidos",
-    order_details: "Detalhes do pedido",
-    order_not_found: "Pedido não encontrado",
-    order_status: "Estado do pedido",
-    order_date: "Data do pedido",
-    payment_status: "Estado do pagamento",
-    delivery_information: "Informação de entrega",
-    payment_information: "Informação de pagamento",
-    order_items: "Artigos do pedido",
-    pending: "Pendente",
-    paid: "Pago",
-    processing: "Em preparação",
-    shipped: "Enviado",
-    delivered: "Entregue",
-    cancelled: "Cancelado",
-    awaiting_confirmation: "Aguarda confirmação",
-    confirmed: "Confirmado",
-    failed: "Falhou",
-    refunded: "Reembolsado",
-    back_to_home: "Voltar ao início",
-    contact_support: "Contactar suporte"
+    "nav.home": "Início", "nav.services": "Serviços", "nav.shop": "Loja", "nav.about": "Sobre", "nav.contact": "Contacto", "nav.login": "Entrar", "nav.cart": "Carrinho",
+
+    /* Home */
+    "home.hero.badge": "Tecnologia que impulsiona o teu negócio", "home.hero.title": "A Solução Completa em Informática e Software para o Teu Negócio", "home.hero.subtitle": "Da venda de equipamentos informáticos ao desenvolvimento de sistemas personalizados e suporte técnico especializado. A Leotech tem tudo o que precisas num só lugar.", "home.hero.btnShop": "Explorar a Loja", "home.hero.btnQuote": "Pedir Orçamento",
+    "home.pillars.title": "Os Nossos Pilares", "home.pillars.shop": "Loja de Produtos", "home.pillars.shopDesc": "Computadores, acessórios e redes das melhores marcas.", "home.pillars.services": "Serviços Técnicos", "home.pillars.servicesDesc": "Manutenção, redes e assistência especializada.", "home.pillars.dev": "Desenvolvimento Web", "home.pillars.devDesc": "Sites e sistemas de gestão feitos à medida.", "home.pillars.link": "Conhecer todos os serviços",
+    "home.trust.delivery": "Entrega Rápida em Maputo", "home.trust.payment": "Pagamento Seguro (e-Mola/M-Pesa)", "home.trust.support": "Suporte Técnico Dedicado",
+    "home.featured.title": "Produtos em Destaque", "home.featured.subtitle": "O melhor equipamento para elevar a tua produtividade.", "home.featured.btnAll": "Ver Toda a Loja",
+    "home.why.title": "Porquê escolher a Leotech?", "home.why.subtitle": "Somos mais do que uma loja, somos o teu parceiro tecnológico.", "home.why.c1Title": "Garantia de Qualidade", "home.why.c1Desc": "Todos os produtos que vendemos passam por um rigoroso controlo de qualidade e têm garantia.", "home.why.c2Title": "Técnicos Certificados", "home.why.c2Desc": "A nossa equipa é formada e especializada para resolver qualquer desafio técnico.", "home.why.c3Title": "Atendimento Próximo", "home.why.c3Desc": "Falamos a tua língua e estamos sempre disponíveis para apoiar o teu negócio.",
+    "home.testimonials.title": "O que dizem os nossos clientes", "home.testimonials.subtitle": "A confiança de quem já trabalha connosco.",
+    "home.testimonials.q1": "\"O FoodManager revolucionou a gestão do nosso restaurante. O controle de mesas e pedidos ficou muito mais eficiente e rápido. Recomendo!\"",
+    "home.testimonials.q2": "\"O sistema FacturacaoPro simplificou toda a nossa emissão de faturas. Rápido, seguro e com relatórios detalhados que facilitam a gestão.\"",
+    "home.testimonials.q3": "\"A gestão de clientes e agendamentos ficou muito mais organizada. O programa de fidelidade é um diferencial incrível para o nosso negócio.\"",
+    "home.cta.title": "Pronto para modernizar o teu negócio?", "home.cta.subtitle": "Fala com a nossa equipa e descobre como podemos ajudar-te a crescer.", "home.cta.btn": "Falar Connosco",
+
+    /* Loja */
+    "shop.badge": "Loja", "shop.title": "Produtos e sistemas", "shop.subtitle": "Sistemas desenvolvidos pela Leotech e produtos informáticos organizados por categoria.", "shop.all": "Todos", "shop.searchPh": "Pesquisar...", "shop.sort.name": "Nome (A-Z)", "shop.sort.priceAsc": "Preço (mais baixo)", "shop.sort.priceDesc": "Preço (mais alto)", "shop.addCart": "Adicionar", "shop.added": "Adicionado ao carrinho", "shop.empty": "Sem produtos nesta categoria.", "shop.details": "Ver", "shop.backToShop": "Voltar à Loja",
+    "cat.sistemas": "Sistemas", "cat.computadores": "Computadores", "cat.acessorios": "Acessórios", "cat.redes": "Redes", "cat.impressoras": "Impressoras", "cat.componentes": "Componentes", "cat.telemoveis": "Telemóveis",
+
+    /* Traduções de Produtos (PT) */
+    "product.sys-food.name": "FoodManager", "product.sys-food.desc": "Gestão completa para restaurantes: mesas, pedidos, cozinha, caixa e pagamentos.",
+    "product.sys-fact.name": "FacturacaoPro", "product.sys-fact.desc": "Software profissional de faturação com 25 módulos, controlo fiscal e gestão integrada.",
+    "product.sys-salao.name": "Sistema Salão de Beleza", "product.sys-salao.desc": "Gestão completa para salões: fila de senhas, agendamentos, fidelidade e finanças.",
+    "product.sys-desp.name": "Gestão Desportiva", "product.sys-desp.desc": "Sistema para clubes: jogadores, equipas, modalidades, jogos e relatórios.",
+    "product.p1.name": "Portátil HP 15", "product.p1.desc": "Intel i5, 8GB RAM, 256GB SSD",
+    "product.p2.name": "Desktop Dell Optiplex", "product.p2.desc": "Intel i3, 8GB RAM, 500GB HDD",
+    "product.p3.name": "Rato Logitech M185", "product.p3.desc": "Sem fios, ergonómico",
+    "product.p4.name": "Teclado Redragon K552", "product.p4.desc": "Mecânico, retroiluminado",
+    "product.p5.name": "Router TP-Link Archer C6", "product.p5.desc": "Wi-Fi AC1200 dual band",
+    "product.p6.name": "Cabo de rede Cat6 (5m)", "product.p6.desc": "Alta velocidade, blindado",
+    "product.p7.name": "Impressora HP LaserJet", "product.p7.desc": "Monocromática, Wi-Fi",
+    "product.p8.name": "SSD Kingston 480GB", "product.p8.desc": "SATA 2.5, alta performance",
+    "product.p9.name": "Memória RAM 8GB DDR4", "product.p9.desc": "2666MHz, compatível com portáteis",
+    "product.p10.name": "Webcam Logitech C270", "product.p10.desc": "HD 720p, microfone integrado",
+
+    /* Página do Produto */
+    "produto.notFound": "Produto não encontrado ou foi removido.",
+    "produto.inStock": "Em Stock", "produto.available": "disponíveis", "produto.outOfStock": "Esgotado", "produto.unavailable": "Indisponível", "produto.addToCart": "Adicionar ao Carrinho", "produto.added": "Adicionado!",
+
+    /* Serviços */
+    "serv.badge": "Serviços", "serv.title": "Soluções tecnológicas para o teu negócio", "serv.subtitle": "Desenvolvimento de software, consultoria de dados, suporte técnico, sites, instalações eléctricas e formação — tudo num só lugar.", "serv.request": "Pedir serviço",
+    "serv.dev.title": "Desenvolvimento de Sistemas", "serv.dev.desc": "Criação de software personalizado, feito à medida para as necessidades específicas de cada negócio.",
+    "serv.db.title": "Consultoria em Banco de Dados", "serv.db.desc": "Organização e estruturação de dados para empresas, com bancos eficientes e seguros.",
+    "serv.support.title": "Suporte Técnico", "serv.support.desc": "Manutenção e resolução de problemas para garantir que os computadores e sistemas funcionam sempre bem.",
+    "serv.web.title": "Criação de Sites", "serv.web.desc": "Sites profissionais e modernos, adaptados a todos os dispositivos.",
+    "serv.elec.title": "Instalações Eléctricas", "serv.elec.desc": "Pequenas instalações e reparações eléctricas com segurança.",
+    "serv.train.title": "Formação em Ferramentas de Escritório", "serv.train.desc": "Capacitação prática em Microsoft Office e informática básica, adaptada ao ritmo de cada aluno.",
+
+    /* Contacto */
+    "contact.badge": "Estamos aqui para ajudar", "contact.title": "Fala connosco", "contact.subtitle": "Escolhe o assunto, indica a categoria e descreve o que precisas. Respondemos o mais rápido possível.", "contact.form.title": "Enviar mensagem", "contact.form.name": "Nome completo *", "contact.form.namePh": "O teu nome", "contact.form.email": "Email *", "contact.form.emailPh": "exemplo@email.com", "contact.form.phone": "Telefone / WhatsApp", "contact.form.phonePh": "+258 ...", "contact.form.subject": "Assunto *", "contact.form.subjectPh": "Seleciona o assunto", "contact.form.category": "Categoria", "contact.form.categoryPh": "Seleciona a categoria", "contact.form.message": "Mensagem *", "contact.form.messagePh": "Descreve o que precisas...", "contact.form.note": "Os campos com * são obrigatórios.", "contact.form.submit": "Enviar mensagem", "contact.form.sending": "A enviar...", "contact.form.success": "Mensagem enviada. Entraremos em contacto em breve.", "contact.form.error": "Não foi possível enviar. Tenta novamente.",
+    "contact.subject.service": "Serviço", "contact.subject.product": "Produto", "contact.subject.support": "Suporte técnico", "contact.subject.quote": "Pedido de orçamento", "contact.subject.system": "Sistema", "contact.subject.other": "Outro",
+    "contact.info.title": "Informação de contacto", "contact.info.addressLabel": "Endereço", "contact.info.address": "Maputo, Moçambique", "contact.info.phoneLabel": "Telefone", "contact.info.emailLabel": "Email", "contact.info.hoursLabel": "Horário", "contact.info.hours": "Segunda a sexta, 08h00–18h00", "contact.quick.title": "Atalhos úteis", "contact.quick.services": "Ver serviços disponíveis", "contact.quick.shop": "Explorar a loja", "contact.quick.support": "Abrir pedido de suporte",
+
+    /* Sobre */
+    "about.badge": "Sobre nós", "about.title": "Quem sou e o que faço", "about.subtitle": "Técnico formado pelo IMEP em Electricidade, Informática e Programação de Aplicações Web. Apaixonado por criar soluções que facilitam a gestão empresarial em Moçambique.", "about.story.title": "A minha história", "about.story.p1": "Sou Leonildo Keysse, técnico formado pelo Instituto Médio Politécnico (IMEP) nas áreas de Electricidade, Informática e Programação de Aplicações Web. Na área de Electricidade, adquiri noções básicas sobre circuitos, esquemas eléctricos e segurança em instalações. Em Informática, aprendi fundamentos de hardware, software, redes e suporte técnico.", "about.story.p2": "Actualmente, estou a concluir o módulo de Desenvolvimento de Páginas Web em HTML, onde aprendi HTML5, CSS3, JavaScript, formulários, acessibilidade e publicação de sites. Desenvolvi quatro sistemas completos com Java Swing e MySQL: FoodManager, FacturacaoPro, Sistema Salão de Beleza e Gestão Desportiva.", "about.story.p3": "Sou apaixonado por tecnologia e estou sempre à procura de aprender mais para criar soluções que facilitem a gestão empresarial em Moçambique.", "about.education.title": "Formação académica", "about.edu.electricidade": "Técnico de Electricidade — 1 ano", "about.edu.informatica": "Técnico de Informática — 1 ano", "about.edu.web": "Programação de Aplicações Web — 1 ano", "about.edu.courses": "Cursos adicionais: Java, PHP, MySQL, HTML, CSS, JS", "about.skills.title": "Competências técnicas", "about.stats.title": "Em números", "about.stats.courses": "Cursos concluídos", "about.stats.systems": "Sistemas criados", "about.stats.tech": "Tecnologias dominadas", "about.stats.functional": "Funcionalidade", "about.systems.title": "Sistemas desenvolvidos", "about.sys.foodmanager": "FoodManager — Restaurantes", "about.sys.facturacao": "FacturacaoPro — Faturação", "about.sys.salao": "Sistema Salão de Beleza", "about.sys.desportiva": "Gestão Desportiva", "about.sys.link": "Ver sistemas na loja", "about.testimonials.title": "O que dizem os clientes", "about.testimonials.subtitle": "Depoimentos reais de quem já usa os sistemas.",
+    "about.testimonials.q1": "\"O FoodManager revolucionou a gestão do nosso restaurante. O controle de mesas e pedidos ficou muito mais eficiente e rápido. Recomendo a todos!\"",
+    "about.testimonials.q2": "\"O sistema FacturacaoPro simplificou toda a nossa emissão de faturas. Rápido, seguro e com relatórios detalhados que facilitam a gestão.\"",
+    "about.testimonials.q3": "\"A gestão de clientes e agendamentos ficou muito mais organizada. O programa de fidelidade é um diferencial incrível para o nosso negócio.\"",
+
+    /* Login/Registo */
+    "login.title": "Entrar", "login.subtitle": "Acede à tua conta Leotech", "login.email": "Email", "login.emailPh": "exemplo@email.com", "login.password": "Palavra-passe", "login.passwordPh": "••••••••", "login.forgot": "Esqueceste a palavra-passe?", "login.submit": "Entrar", "login.submitting": "A entrar...", "login.noAccount": "Ainda não tens conta?", "login.create": "Criar conta", "recover.title": "Recuperar Conta", "recover.subtitle": "Enviaremos um link para o teu email.", "recover.email": "O teu Email", "recover.emailPh": "exemplo@email.com", "recover.submit": "Enviar Link", "recover.back": "Voltar ao Login",
+    "registo.title": "Criar conta", "registo.subtitle": "Junta-te à Leotech", "registo.name": "Nome completo", "registo.namePh": "O teu nome", "registo.email": "Email", "registo.emailPh": "exemplo@email.com", "registo.password": "Palavra-passe", "registo.passwordPh": "Mínimo 6 caracteres", "registo.passwordHint": "Mínimo 6 caracteres", "registo.password2": "Confirmar palavra-passe", "registo.password2Ph": "Repete a palavra-passe", "registo.submit": "Criar conta", "registo.submitting": "A criar conta...", "registo.hasAccount": "Já tens conta?", "registo.login": "Entrar",
+
+    /* Carrinho/Checkout */
+    "cart.title": "Carrinho", "cart.subtitle": "Revisa os teus artigos antes de finalizar a compra.", "cart.empty": "O teu carrinho está vazio.", "cart.emptyCta": "Ver produtos", "cart.remove": "Remover", "cart.summary": "Resumo", "cart.iva": "IVA (16%)", "cart.total": "Total", "cart.checkout": "Finalizar compra", "cart.continue": "Continuar a comprar", "cart.removeConfirm": "Remover este artigo do carrinho?",
+    "checkout.title": "Finalizar compra", "checkout.subtitle": "Preenche os teus dados para concluir o pedido.", "checkout.info": "Dados pessoais", "checkout.name": "Nome completo *", "checkout.namePh": "O teu nome", "checkout.email": "Email *", "checkout.emailPh": "exemplo@email.com", "checkout.phone": "Telefone / WhatsApp *", "checkout.phonePh": "+258 ...", "checkout.delivery": "Método de entrega", "checkout.delivery.pickup": "Recolha no escritório (grátis)", "checkout.delivery.maputo": "Entrega em Maputo (500 MZN)", "checkout.delivery.other": "Entrega fora de Maputo (1.500 MZN)", "checkout.address": "Endereço de entrega *", "checkout.addressPh": "Rua, bairro, número, referência", "checkout.payment": "Método de pagamento", "checkout.pay.emola": "e-Mola", "checkout.pay.mpesa": "M-Pesa", "checkout.pay.transfer": "Transferência bancária", "checkout.pay.cash": "Numerário (na entrega)", "checkout.paymentNote": "O pagamento será confirmado por telefone após o pedido.", "checkout.summary": "Resumo do pedido", "checkout.iva": "IVA (16%)", "checkout.shipping": "Entrega", "checkout.total": "Total", "checkout.submit": "Confirmar pedido", "checkout.submitting": "A processar...", "checkout.success": "Pedido confirmado!", "checkout.successMsg": "Recebemos o teu pedido e entraremos em contacto para confirmar o pagamento.", "checkout.orderNumber": "Número do pedido", "checkout.backHome": "Voltar ao início", "checkout.empty": "O carrinho está vazio. Adiciona produtos antes de finalizar.", "checkout.error": "Não foi possível processar. Tenta novamente.", "checkout.addressRequired": "Indica o endereço para entrega.",
+
+    /* Conta / Admin / Estafeta */
+    "conta.profile": "O Meu Perfil", "conta.myOrders": "Os Meus Pedidos", "conta.myServices": "Os Meus Serviços", "conta.support": "Suporte", "conta.logout": "Sair", "conta.fullName": "Nome completo", "conta.email": "Email (não editável)", "conta.phone": "Telefone / WhatsApp", "conta.save": "Guardar alterações", "conta.openTicket": "Abrir Pedido de Suporte", "conta.supportDesc": "Precisas de ajuda com um produto ou serviço? Abre um ticket e responde-em breve.", "conta.subject": "Assunto", "conta.message": "Mensagem", "conta.sendTicket": "Enviar Ticket",
+    "admin.dashboard": "Dashboard", "admin.orders": "Pedidos", "admin.products": "Produtos", "admin.stock": "Gestão de Stock", "admin.categories": "Categorias", "admin.messages": "Mensagens", "admin.services": "Serviços", "admin.support": "Suporte", "admin.users": "Utilizadores", "admin.reports": "Relatórios", "admin.backToSite": "Voltar ao Site", "admin.overview": "Visão Geral", "admin.totalOrders": "Total de Pedidos", "admin.totalSales": "Vendas Totais", "admin.pending": "Pendentes", "admin.tickets": "Tickets", "admin.recentOrders": "Últimos Pedidos", "admin.id": "ID", "admin.customer": "Cliente", "admin.date": "Data", "admin.total": "Total", "admin.logout": "Sair", "admin.clearData": "Limpar Dados de Teste", "admin.order": "Pedido", "admin.items": "Artigos", "admin.courier": "Estafeta", "admin.status": "Estado", "admin.actions": "Ações", "admin.name": "Nome", "admin.price": "Preço", "admin.category": "Categoria", "admin.quantity": "Quantidade em Stock", "admin.image": "Imagem", "admin.description": "Descrição", "admin.addProduct": "Adicionar Novo Produto", "admin.photo": "Foto", "admin.stockQty": "Stock", "admin.currentStock": "Stock Atual", "admin.updateStock": "Atualizar Stock", "admin.categoryName": "Nome da Categoria", "admin.add": "Adicionar", "admin.contact": "Contacto", "admin.subject": "Assunto / Mensagem", "admin.product": "Produto", "admin.client": "Cliente", "admin.address": "Endereço", "admin.action": "Ação", "admin.save": "Guardar", "admin.saved": "Salvo", "admin.servicesTitle": "Pedidos de Serviços", "admin.service": "Serviço", "admin.technician": "Técnico", "admin.supportTitle": "Suporte ao Cliente", "admin.ticket": "Ticket", "admin.clientEmail": "Email Cliente", "admin.subjectMsg": "Assunto / Mensagem", "admin.usersTitle": "Gestão de Utilizadores", "admin.registerEmployee": "Registar Novo Funcionário", "admin.employeeDesc": "Insere os dados básicos. O email e a palavra-passe serão gerados automaticamente pelo sistema.", "admin.whatsappNumber": "Número de WhatsApp", "admin.rolePermission": "Cargo / Permissão", "admin.createAccount": "Criar conta", "admin.accountCreated": "Conta Criada!", "admin.generatedCredentials": "O sistema gerou as credenciais de acesso.", "admin.howToSend": "Como queres enviar os dados de acesso?", "admin.viaEmail": "Via Email", "admin.viaWhatsApp": "Via WhatsApp", "admin.openEmailApp": "Abrir App de Email", "admin.openWhatsApp": "Abrir WhatsApp", "admin.close": "Fechar", "admin.reportsTitle": "Relatórios de Vendas", "admin.topProducts": "Produtos Mais Vendidos", "admin.salesByCategory": "Vendas por Categoria", "admin.noSales": "Sem vendas registadas.", "admin.noCategoryData": "Sem dados de categorias.",
+    "estafeta.deliveries": "As Minhas Entregas", "estafeta.panel": "Painel de Entregas", "estafeta.logout": "Sair",
+
+    /* ADIÇÃO AQUI: MENU DO UTILIZADOR */
+    "user.profile": "Perfil", "user.orders": "Os meus pedidos", "user.services": "Os meus serviços", "user.logout": "Sair",
+
+    /* Footer */
+    "footer.tagline": "Informática, programação e produtos informáticos.", "footer.company": "Empresa", "footer.services": "Serviços", "footer.shop": "Loja", "footer.about": "Sobre nós", "footer.allServices": "Todos os serviços", "footer.support": "Suporte", "footer.categories": "Categorias", "footer.rights": "Todos os direitos reservados.", "footer.made": "Feito em Moçambique"
   },
 
   en: {
-    home: "Home",
-    products: "Products",
-    categories: "Categories",
-    contact: "Contact",
-    cart: "Cart",
-    my_account: "My account",
-    login: "Sign in",
-    register: "Create account",
-    logout: "Sign out",
-    loading: "Loading...",
-    see_all: "See all",
-    search_placeholder: "Search products...",
-    rights: "All rights reserved.",
-    quick_links: "Quick links",
-    footer_about: "Your online store for bags, clothes, phones and accessories in Mozambique.",
-    free_delivery: "Deliveries in Maputo",
-    hero_badge: "New arrivals",
-    hero_title: "Shop bags, clothes, phones and accessories",
-    hero_text: "Selected products with prices in Mozambican Metical and delivery across Mozambique.",
-    shop_now: "Shop now",
-    shop_by_category: "Shop by category",
-    featured_products: "Featured products",
-    fast_delivery: "Fast delivery",
-    fast_delivery_text: "Delivery in Maputo and other areas.",
-    secure_payment: "Secure payment",
-    secure_payment_text: "Multicaixa Express, bank transfer or cash on delivery.",
-    support: "Support",
-    support_text: "Contact us by phone, email or WhatsApp.",
-    no_categories: "No categories available.",
-    no_products: "No products available.",
-    error_loading_categories: "Error loading categories.",
-    error_loading_products: "Error loading products.",
-    added_to_cart: "Product added to cart",
-    all_products: "All available products",
-    filters: "Filters",
-    category: "Category",
-    all_categories: "All categories",
-    sort_by: "Sort by",
-    newest: "Newest",
-    price_low_high: "Price: low to high",
-    price_high_low: "Price: high to low",
-    name_a_z: "Name: A-Z",
-    price_range: "Price range",
-    min_price: "Min",
-    max_price: "Max",
-    in_stock_only: "In-stock products only",
-    apply_filters: "Apply filters",
-    clear_filters: "Clear filters",
-    results_found: "product(s) found",
-    category_label: "Category:",
-    no_products_found: "No products found",
-    no_products_found_text: "Try changing the filters or searching for another term.",
-    promotion: "Sale",
-    out_of_stock: "Out of stock",
-    add_to_cart: "Add",
-    loading_products: "Loading products...",
-    product_not_found: "Product not found",
-    back_to_products: "Back to products",
-    choose_option: "Choose an option",
-    quantity: "Quantity",
-    add_to_cart_full: "Add to cart",
-    buy_now: "Buy now",
-    in_stock: "In stock",
-    product_unavailable: "This product is unavailable.",
-    product_details: "Product details",
-    related_products: "Related products",
-    no_related_products: "No related products available.",
-    delivery_info: "Delivery in Maputo and other areas.",
-    payment_info: "Multicaixa Express, bank transfer or cash on delivery.",
-    support_info: "Support: +258 85 321 7149",
-    shopping_cart: "Shopping cart",
-    cart_empty: "Your cart is empty",
-    cart_empty_text: "Add products to continue shopping.",
-    continue_shopping: "Continue shopping",
-    product: "Product",
-    price: "Price",
-    subtotal: "Subtotal",
-    total: "Total",
-    remove: "Remove",
-    clear_cart: "Clear cart",
-    proceed_to_checkout: "Proceed to checkout",
-    cart_updated: "Cart updated",
-    product_removed: "Product removed from cart",
-    cart_cleared: "Cart cleared",
-    order_summary: "Order summary",
-    items: "item(s)",
-    delivery_fee: "Delivery fee",
-    calculated_at_checkout: "Calculated at checkout",
-    free: "Free",
-    checkout_title: "Checkout",
-    checkout_subtitle: "Confirm your details and complete your order.",
-    customer_information: "Customer information",
-    full_name: "Full name",
-    email: "Email",
-    phone: "Phone",
-    alternative_phone: "Alternative phone",
-    delivery_address: "Delivery address",
-    province: "Province",
-    city: "City / District",
-    neighborhood: "Neighborhood",
-    street: "Street / Avenue",
-    address_reference: "Address reference",
-    payment_method: "Payment method",
-    multicaixa_express: "Multicaixa Express",
-    multicaixa_express_text: "You will receive instructions to confirm payment.",
-    bank_transfer: "Bank transfer",
-    bank_transfer_text: "Send the payment receipt after transferring.",
-    cash_on_delivery: "Cash on delivery",
-    cash_on_delivery_text: "Pay in cash when receiving your order.",
-    order_notes: "Order notes",
-    order_notes_placeholder: "Write any delivery or order observation...",
-    place_order: "Place order",
-    back_to_cart: "Back to cart",
-    processing_order: "Processing order...",
-    order_created: "Order created successfully",
-    order_number: "Order number",
-    view_order: "View order",
-    order_error: "Error creating order",
-    order_error_text: "Check your details and try again.",
-    fill_required_fields: "Fill in the required fields",
-    check_form_data: "Check the form data.",
-    my_orders: "My orders",
-    order_details: "Order details",
-    order_not_found: "Order not found",
-    order_status: "Order status",
-    order_date: "Order date",
-    payment_status: "Payment status",
-    delivery_information: "Delivery information",
-    payment_information: "Payment information",
-    order_items: "Order items",
-    pending: "Pending",
-    paid: "Paid",
-    processing: "Processing",
-    shipped: "Shipped",
-    delivered: "Delivered",
-    cancelled: "Cancelled",
-    awaiting_confirmation: "Awaiting confirmation",
-    confirmed: "Confirmed",
-    failed: "Failed",
-    refunded: "Refunded",
-    back_to_home: "Back to home",
-    contact_support: "Contact support"
+    "nav.home": "Home", "nav.services": "Services", "nav.shop": "Shop", "nav.about": "About", "nav.contact": "Contact", "nav.login": "Sign in", "nav.cart": "Cart",
+
+    /* Home */
+    "home.hero.badge": "Technology that drives your business", "home.hero.title": "The Complete IT and Software Solution for Your Business", "home.hero.subtitle": "From selling computer equipment to developing custom systems and specialized technical support. Leotech has everything you need in one place.", "home.hero.btnShop": "Explore the Shop", "home.hero.btnQuote": "Request a Quote",
+    "home.pillars.title": "Our Pillars", "home.pillars.shop": "Product Store", "home.pillars.shopDesc": "Computers, accessories and networking from top brands.", "home.pillars.services": "Technical Services", "home.pillars.servicesDesc": "Maintenance, networking and specialized assistance.", "home.pillars.dev": "Web Development", "home.pillars.devDesc": "Websites and management systems tailored to you.", "home.pillars.link": "Discover all services",
+    "home.trust.delivery": "Fast Delivery in Maputo", "home.trust.payment": "Secure Payment (e-Mola/M-Pesa)", "home.trust.support": "Dedicated Technical Support",
+    "home.featured.title": "Featured Products", "home.featured.subtitle": "The best equipment to boost your productivity.", "home.featured.btnAll": "View Full Shop",
+    "home.why.title": "Why choose Leotech?", "home.why.subtitle": "We are more than a store, we are your technology partner.", "home.why.c1Title": "Quality Guarantee", "home.why.c1Desc": "All products we sell undergo strict quality control and come with a warranty.", "home.why.c2Title": "Certified Technicians", "home.why.c2Desc": "Our team is trained and specialized to solve any technical challenge.", "home.why.c3Title": "Close Support", "home.why.c3Desc": "We speak your language and are always available to support your business.",
+    "home.testimonials.title": "What our clients say", "home.testimonials.subtitle": "The trust of those who already work with us.",
+    "home.testimonials.q1": "\"FoodManager revolutionized our restaurant's management. Table and order control became much more efficient and faster. I highly recommend it!\"",
+    "home.testimonials.q2": "\"The FacturacaoPro system simplified all our invoicing. Fast, secure and with detailed reports that facilitate management.\"",
+    "home.testimonials.q3": "\"Client management and scheduling became much more organized. The loyalty program is an incredible differentiator for our business.\"",
+    "home.cta.title": "Ready to modernize your business?", "home.cta.subtitle": "Talk to our team and find out how we can help you grow.", "home.cta.btn": "Talk to Us",
+
+    /* Loja */
+    "shop.badge": "Shop", "shop.title": "Products and systems", "shop.subtitle": "Systems developed by Leotech and IT products organised by category.", "shop.all": "All", "shop.searchPh": "Search...", "shop.sort.name": "Name (A-Z)", "shop.sort.priceAsc": "Price (lowest)", "shop.sort.priceDesc": "Price (highest)", "shop.addCart": "Add", "shop.added": "Added to cart", "shop.empty": "No products in this category.", "shop.details": "View", "shop.backToShop": "Back to Shop",
+    "cat.sistemas": "Systems", "cat.computadores": "Computers", "cat.acessorios": "Accessories", "cat.redes": "Networking", "cat.impressoras": "Printers", "cat.componentes": "Components", "cat.telemoveis": "Mobile Phones",
+
+    /* Traduções de Produtos (EN) */
+    "product.sys-food.name": "FoodManager", "product.sys-food.desc": "Complete management for restaurants: tables, orders, kitchen, cashier and payments.",
+    "product.sys-fact.name": "FacturacaoPro", "product.sys-fact.desc": "Professional invoicing software with 25 modules, fiscal control and integrated management.",
+    "product.sys-salao.name": "Beauty Salon System", "product.sys-salao.desc": "Complete management for salons: queue tickets, appointments, loyalty and finances.",
+    "product.sys-desp.name": "Sports Management", "product.sys-desp.desc": "System for clubs: players, teams, sports, matches and reports.",
+    "product.p1.name": "HP 15 Laptop", "product.p1.desc": "Intel i5, 8GB RAM, 256GB SSD",
+    "product.p2.name": "Dell Optiplex Desktop", "product.p2.desc": "Intel i3, 8GB RAM, 500GB HDD",
+    "product.p3.name": "Logitech M185 Mouse", "product.p3.desc": "Wireless, ergonomic",
+    "product.p4.name": "Redragon K552 Keyboard", "product.p4.desc": "Mechanical, backlit",
+    "product.p5.name": "TP-Link Archer C6 Router", "product.p5.desc": "Wi-Fi AC1200 dual band",
+    "product.p6.name": "Cat6 Network Cable (5m)", "product.p6.desc": "High speed, shielded",
+    "product.p7.name": "HP LaserJet Printer", "product.p7.desc": "Monochrome, Wi-Fi",
+    "product.p8.name": "Kingston 480GB SSD", "product.p8.desc": "SATA 2.5, high performance",
+    "product.p9.name": "8GB DDR4 RAM", "product.p9.desc": "2666MHz, laptop compatible",
+    "product.p10.name": "Logitech C270 Webcam", "product.p10.desc": "HD 720p, built-in microphone",
+
+    /* Página do Produto */
+    "produto.notFound": "Product not found or has been removed.",
+    "produto.inStock": "In Stock", "produto.available": "available", "produto.outOfStock": "Out of Stock", "produto.unavailable": "Unavailable", "produto.addToCart": "Add to Cart", "produto.added": "Added!",
+
+    /* Serviços */
+    "serv.badge": "Services", "serv.title": "Technology solutions for your business", "serv.subtitle": "Software development, data consulting, technical support, websites, electrical installations and training — all in one place.", "serv.request": "Request service",
+    "serv.dev.title": "Systems Development", "serv.dev.desc": "Custom software built to fit each business's specific needs.",
+    "serv.db.title": "Database Consulting", "serv.db.desc": "Organising and structuring company data with efficient and secure databases.",
+    "serv.support.title": "Technical Support", "serv.support.desc": "Maintenance and troubleshooting to keep computers and systems running smoothly.",
+    "serv.web.title": "Website Creation", "serv.web.desc": "Professional, modern websites adapted to all devices.",
+    "serv.elec.title": "Electrical Installations", "serv.elec.desc": "Small, safe electrical installations and repairs.",
+    "serv.train.title": "Office Tools Training", "serv.train.desc": "Practical Microsoft Office and basic IT training, adapted to each student's pace.",
+
+    /* Contacto */
+    "contact.badge": "We're here to help", "contact.title": "Get in touch", "contact.subtitle": "Choose a subject, pick the category and describe what you need. We reply as fast as we can.", "contact.form.title": "Send a message", "contact.form.name": "Full name *", "contact.form.namePh": "Your name", "contact.form.email": "Email *", "contact.form.emailPh": "example@email.com", "contact.form.phone": "Phone / WhatsApp", "contact.form.phonePh": "+258 ...", "contact.form.subject": "Subject *", "contact.form.subjectPh": "Choose a subject", "contact.form.category": "Category", "contact.form.categoryPh": "Choose a category", "contact.form.message": "Message *", "contact.form.messagePh": "Describe what you need...", "contact.form.note": "Fields marked with * are required.", "contact.form.submit": "Send message", "contact.form.sending": "Sending...", "contact.form.success": "Message sent. We'll be in touch soon.", "contact.form.error": "Could not send. Please try again.", "contact.subject.service": "Service", "contact.subject.product": "Product", "contact.subject.support": "Technical support", "contact.subject.quote": "Request a quote", "contact.subject.system": "System", "contact.subject.other": "Other", "contact.info.title": "Contact information", "contact.info.addressLabel": "Address", "contact.info.address": "Maputo, Mozambique", "contact.info.phoneLabel": "Phone", "contact.info.emailLabel": "Email", "contact.info.hoursLabel": "Hours", "contact.info.hours": "Monday to Friday, 8am–6pm", "contact.quick.title": "Quick links", "contact.quick.services": "View available services", "contact.quick.shop": "Browse the shop", "contact.quick.support": "Open a support request",
+
+    /* Sobre */
+    "about.badge": "About us", "about.title": "Who I am and what I do", "about.subtitle": "Technician trained at IMEP in Electricity, IT and Web Application Programming. Passionate about creating solutions that make business management easier in Mozambique.", "about.story.title": "My story", "about.story.p1": "I'm Leonildo Keysse, a technician trained at the Instituto Médio Politécnico (IMEP) in Electricity, IT and Web Application Programming. In Electricity, I learned the basics of circuits, electrical diagrams and installation safety. In IT, I learned the fundamentals of hardware, software, networking and technical support.", "about.story.p2": "I'm currently finishing the Web Development module in HTML, where I learned HTML5, CSS3, JavaScript, forms, accessibility and website publishing. I've developed four complete systems with Java Swing and MySQL: FoodManager, FacturacaoPro, Beauty Salon System and Sports Management.", "about.story.p3": "I'm passionate about technology and always looking to learn more to create solutions that make business management easier in Mozambique.", "about.education.title": "Academic background", "about.edu.electricidade": "Electricity Technician — 1 year", "about.edu.informatica": "IT Technician — 1 year", "about.edu.web": "Web Application Programming — 1 year", "about.edu.courses": "Additional courses: Java, PHP, MySQL, HTML, CSS, JS", "about.skills.title": "Technical skills", "about.stats.title": "In numbers", "about.stats.courses": "Courses completed", "about.stats.systems": "Systems built", "about.stats.tech": "Technologies mastered", "about.stats.functional": "Functionality", "about.systems.title": "Systems developed", "about.sys.foodmanager": "FoodManager — Restaurants", "about.sys.facturacao": "FacturacaoPro — Invoicing", "about.sys.salao": "Beauty Salon System", "about.sys.desportiva": "Sports Management", "about.sys.link": "See systems in the shop", "about.testimonials.title": "What clients say", "about.testimonials.subtitle": "Real testimonials from people already using the systems.",
+    "about.testimonials.q1": "\"FoodManager revolutionized our restaurant's management. Table and order control became much more efficient and faster. I highly recommend it!\"",
+    "about.testimonials.q2": "\"The FacturacaoPro system simplified all our invoicing. Fast, secure and with detailed reports that facilitate management.\"",
+    "about.testimonials.q3": "\"Client management and scheduling became much more organized. The loyalty program is an incredible differentiator for our business.\"",
+
+    /* Login/Registo */
+    "login.title": "Sign in", "login.subtitle": "Sign in to your Leotech account", "login.email": "Email", "login.emailPh": "example@email.com", "login.password": "Password", "login.passwordPh": "••••••••", "login.forgot": "Forgot your password?", "login.submit": "Sign in", "login.submitting": "Signing in...", "login.noAccount": "Don't have an account yet?", "login.create": "Create account", "recover.title": "Recover Account", "recover.subtitle": "We'll send a link to your email.", "recover.email": "Your Email", "recover.emailPh": "example@email.com", "recover.submit": "Send Link", "recover.back": "Back to Login",
+    "registo.title": "Create account", "registo.subtitle": "Join Leotech", "registo.name": "Full name", "registo.namePh": "Your name", "registo.email": "Email", "registo.emailPh": "example@email.com", "registo.password": "Password", "registo.passwordPh": "At least 6 characters", "registo.passwordHint": "At least 6 characters", "registo.password2": "Confirm password", "registo.password2Ph": "Repeat the password", "registo.submit": "Create account", "registo.submitting": "Creating account...", "registo.hasAccount": "Already have an account?", "registo.login": "Sign in",
+
+    /* Carrinho/Checkout */
+    "cart.title": "Cart", "cart.subtitle": "Review your items before checkout.", "cart.empty": "Your cart is empty.", "cart.emptyCta": "Browse products", "cart.remove": "Remove", "cart.summary": "Summary", "cart.iva": "VAT (16%)", "cart.total": "Total", "cart.checkout": "Checkout", "cart.continue": "Continue shopping", "cart.removeConfirm": "Remove this item from the cart?",
+    "checkout.title": "Checkout", "checkout.subtitle": "Fill in your details to complete the order.", "checkout.info": "Personal details", "checkout.name": "Full name *", "checkout.namePh": "Your name", "checkout.email": "Email *", "checkout.emailPh": "example@email.com", "checkout.phone": "Phone / WhatsApp *", "checkout.phonePh": "+258 ...", "checkout.delivery": "Delivery method", "checkout.delivery.pickup": "Pickup at office (free)", "checkout.delivery.maputo": "Delivery in Maputo (500 MZN)", "checkout.delivery.other": "Delivery outside Maputo (1,500 MZN)", "checkout.address": "Delivery address *", "checkout.addressPh": "Street, neighbourhood, number, landmark", "checkout.payment": "Payment method", "checkout.pay.emola": "e-Mola", "checkout.pay.mpesa": "M-Pesa", "checkout.pay.transfer": "Bank transfer", "checkout.pay.cash": "Cash (on delivery)", "checkout.paymentNote": "Payment will be confirmed by phone after the order.", "checkout.summary": "Order summary", "checkout.iva": "VAT (16%)", "checkout.shipping": "Delivery", "checkout.total": "Total", "checkout.submit": "Confirm order", "checkout.submitting": "Processing...", "checkout.success": "Order confirmed!", "checkout.successMsg": "We received your order and will contact you to confirm payment.", "checkout.orderNumber": "Order number", "checkout.backHome": "Back to home", "checkout.empty": "Cart is empty. Add products before checkout.", "checkout.error": "Could not process. Please try again.", "checkout.addressRequired": "Please enter the delivery address.",
+
+    /* Conta / Admin / Estafeta */
+    "conta.profile": "My Profile", "conta.myOrders": "My Orders", "conta.myServices": "My Services", "conta.support": "Support", "conta.logout": "Log out", "conta.fullName": "Full name", "conta.email": "Email (read-only)", "conta.phone": "Phone / WhatsApp", "conta.save": "Save changes", "conta.openTicket": "Open Support Ticket", "conta.supportDesc": "Need help with a product or service? Open a ticket and we'll reply shortly.", "conta.subject": "Subject", "conta.message": "Message", "conta.sendTicket": "Send Ticket",
+    "admin.dashboard": "Dashboard", "admin.orders": "Orders", "admin.products": "Products", "admin.stock": "Stock Management", "admin.categories": "Categories", "admin.messages": "Messages", "admin.services": "Services", "admin.support": "Support", "admin.users": "Users", "admin.reports": "Reports", "admin.backToSite": "Back to Site", "admin.overview": "Overview", "admin.totalOrders": "Total Orders", "admin.totalSales": "Total Sales", "admin.pending": "Pending", "admin.tickets": "Tickets", "admin.recentOrders": "Recent Orders", "admin.id": "ID", "admin.customer": "Customer", "admin.date": "Date", "admin.total": "Total", "admin.logout": "Log out", "admin.clearData": "Clear Test Data", "admin.order": "Order", "admin.items": "Items", "admin.courier": "Courier", "admin.status": "Status", "admin.actions": "Actions", "admin.name": "Name", "admin.price": "Price", "admin.category": "Category", "admin.quantity": "Stock Quantity", "admin.image": "Image", "admin.description": "Description", "admin.addProduct": "Add New Product", "admin.photo": "Photo", "admin.stockQty": "Stock", "admin.currentStock": "Current Stock", "admin.updateStock": "Update Stock", "admin.categoryName": "Category Name", "admin.add": "Add", "admin.contact": "Contact", "admin.subject": "Subject / Message", "admin.product": "Product", "admin.client": "Client", "admin.address": "Address", "admin.action": "Action", "admin.save": "Save", "admin.saved": "Saved", "admin.servicesTitle": "Service Requests", "admin.service": "Service", "admin.technician": "Technician", "admin.supportTitle": "Customer Support", "admin.ticket": "Ticket", "admin.clientEmail": "Client Email", "admin.subjectMsg": "Subject / Message", "admin.usersTitle": "User Management", "admin.registerEmployee": "Register New Employee", "admin.employeeDesc": "Enter basic details. The email and password will be generated automatically by the system.", "admin.whatsappNumber": "WhatsApp Number", "admin.rolePermission": "Role / Permission", "admin.createAccount": "Create account", "admin.accountCreated": "Account Created!", "admin.generatedCredentials": "The system generated the access credentials.", "admin.howToSend": "How do you want to send the access data?", "admin.viaEmail": "Via Email", "admin.viaWhatsApp": "Via WhatsApp", "admin.openEmailApp": "Open Email App", "admin.openWhatsApp": "Open WhatsApp", "admin.close": "Close", "admin.reportsTitle": "Sales Reports", "admin.topProducts": "Best Selling Products", "admin.salesByCategory": "Sales by Category", "admin.noSales": "No sales recorded.", "admin.noCategoryData": "No category data.",
+    "estafeta.deliveries": "My Deliveries", "estafeta.panel": "Delivery Panel", "estafeta.logout": "Log out",
+
+    /* ADIÇÃO AQUI: MENU DO UTILIZADOR */
+    "user.profile": "Profile", "user.orders": "My orders", "user.services": "My services", "user.logout": "Sign out",
+
+    /* Footer */
+    "footer.tagline": "IT, software and computer products.", "footer.company": "Company", "footer.services": "Services", "footer.shop": "Shop", "footer.about": "About us", "footer.allServices": "All services", "footer.support": "Support", "footer.categories": "Categories", "footer.rights": "All rights reserved.", "footer.made": "Made in Mozambique"
   }
 };
 
-function getCurrentLanguage() {
-  const savedLanguage = localStorage.getItem("loja_mz_language");
-
-  if (savedLanguage === "pt" || savedLanguage === "en") {
-    return savedLanguage;
-  }
-
-  return window.APP_CONFIG?.defaultLanguage || "pt";
-}
-
-function getTranslation(key) {
-  const language = getCurrentLanguage();
-
-  return (
-    translations[language]?.[key] ||
-    translations.pt[key] ||
-    key
-  );
-}
-
-function applyTranslations() {
-  const language = getCurrentLanguage();
-  const dictionary = translations[language];
-
-  document.documentElement.lang = language;
-
-  const languageLabel = document.getElementById("current-language");
-
-  if (languageLabel) {
-    languageLabel.textContent = language.toUpperCase();
-  }
-
-  document.querySelectorAll("[data-i18n]").forEach(element => {
-    const key = element.getAttribute("data-i18n");
-
-    if (dictionary[key]) {
-      element.textContent = dictionary[key];
-    }
-  });
-
-  document.querySelectorAll("[data-i18n-placeholder]").forEach(element => {
-    const key = element.getAttribute("data-i18n-placeholder");
-
-    if (dictionary[key]) {
-      element.placeholder = dictionary[key];
-    }
-  });
-
-  document.querySelectorAll("[data-i18n-title]").forEach(element => {
-    const key = element.getAttribute("data-i18n-title");
-
-    if (dictionary[key]) {
-      element.title = dictionary[key];
-    }
-  });
-
-  document.querySelectorAll("[data-i18n-aria-label]").forEach(element => {
-    const key = element.getAttribute("data-i18n-aria-label");
-
-    if (dictionary[key]) {
-      element.setAttribute("aria-label", dictionary[key]);
-    }
-  });
-}
-
-function setLanguage(language) {
-  if (!translations[language]) return;
-
-  localStorage.setItem("loja_mz_language", language);
-  applyTranslations();
-  window.location.reload();
-}
+window.LEOTECH_I18N = LEOTECH_I18N;
