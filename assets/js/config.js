@@ -1,23 +1,23 @@
-window.LEOTECH_CONFIG = {
-  SUPABASE_URL: "https://tzdsyebdcowpihilundl.supabase.co",
-  SUPABASE_ANON_KEY: "sb_publishable_0iIAzzqO4azhx8qgx9Mf9w__wy_Dt2f",
-  CURRENCY: "MZN"
-};
+/* =========================================
+   Loja MZ — Configuração geral
+   ========================================= */
 
-// Carrega a biblioteca do Supabase automaticamente
-(function loadSupabase() {
-  var script = document.createElement('script');
-  script.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2";
-  script.onload = function() {
-    if (window.LEOTECH_CONFIG.SUPABASE_URL && window.LEOTECH_CONFIG.SUPABASE_ANON_KEY) {
-      window.supabaseClient = supabase.createClient(
-        window.LEOTECH_CONFIG.SUPABASE_URL,
-        window.LEOTECH_CONFIG.SUPABASE_ANON_KEY
-      );
-      console.log("Supabase ligado com sucesso!");
-    } else {
-      console.warn("Supabase não configurado.");
-    }
-  };
-  document.head.appendChild(script);
-})();
+// Preenche com a URL do teu projeto.
+const SUPABASE_URL = "https://ajuknuxvnwpuxcmdrneu.supabase.co";
+
+// Preenche com a Publishable key ou a chave pública anon.
+// Nunca coloques aqui uma Secret key ou service_role.
+const SUPABASE_ANON_KEY = "sb_publishable_TLs-x873FAhavnxE8eGkpQ_GZtLfzkJ";
+
+const APP_CONFIG = {
+  storeName: "Loja MZ",
+
+  defaultLanguage: "pt",
+
+  currency: "MZN",
+  currencySymbol: "MT",
+
+  supportEmail: "leonildokeysse49@gmail.com",
+  supportPhone: "+258 85 321 7149",
+  whatsappNumber: "258853217149"
+};
